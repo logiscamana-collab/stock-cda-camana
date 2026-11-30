@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:34:38",
+  "updated_at": "2026-11-30T07:58:23",
   "source": "11 BEBIDA CAMANA NOVIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -1984,52 +1984,6 @@
     "Status": "En circulación",
     "Familia": "Todos"
   },
-  "fecha_ingresos": "28/11/2026",
-  "nuevos_ingresos": [
-    {
-      "Código": "256524",
-      "Descripción": "COCA COLA PET 3LT X4 RF",
-      "Cantidad": 600
-    },
-    {
-      "Código": "256759",
-      "Descripción": "COCA COLA PET 600MLX12 RF",
-      "Cantidad": 1000
-    },
-    {
-      "Código": "250681",
-      "Descripción": "COCA COLA VR1500x08",
-      "Cantidad": 60
-    },
-    {
-      "Código": "250418",
-      "Descripción": "COCA COLA VR296x24",
-      "Cantidad": 160
-    },
-    {
-      "Código": "751595",
-      "Descripción": "HEINEKEN BNR 330 MLX06 HNS",
-      "Cantidad": 260
-    },
-    {
-      "Código": "256790",
-      "Descripción": "INCA KOLA PET 3LX04-RF 2.0",
-      "Cantidad": 600
-    },
-    {
-      "Código": "256817",
-      "Descripción": "INCA KOLA PET 600ML X12 RF 2.0",
-      "Cantidad": 400
-    },
-    {
-      "Código": "256783",
-      "Descripción": "SAN LUIS SIN GAS PET 750 MLX15 ET",
-      "Cantidad": 120
-    },
-    {
-      "Código": "751598",
-      "Descripción": "TRES CRUCES LAG LATA 473MLX06",
-      "Cantidad": 294
-    }
-  ]
+  "fecha_ingresos": "30/11/2026",
+  "nuevos_ingresos": []
 }
