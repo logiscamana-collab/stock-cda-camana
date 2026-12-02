@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T20:41:00",
+  "updated_at": "2026-12-02T08:09:46",
   "source": "11 BEBIDA CAMANA NOVIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -302,7 +302,7 @@
       "BASIS": 360,
       "SAP": 751598,
       "DESCRIPCIÓN": "TRES CRUCES LAG LATA 473MLX06",
-      "STOCK PT": 281.67,
+      "STOCK PT": 575.67,
       "Familia": "Cerveza",
       "Status": "En circulación"
     },
@@ -1984,122 +1984,6 @@
     "Status": "En circulación",
     "Familia": "Todos"
   },
-  "fecha_ingresos": "01/12/2026",
-  "nuevos_ingresos": [
-    {
-      "Código": "250416",
-      "Descripción": "COCA COLA 192 VRE x24",
-      "Cantidad": 80
-    },
-    {
-      "Código": "256524",
-      "Descripción": "COCA COLA PET 3LT X4 RF",
-      "Cantidad": 360
-    },
-    {
-      "Código": "256759",
-      "Descripción": "COCA COLA PET 600MLX12 RF",
-      "Cantidad": 400
-    },
-    {
-      "Código": "257154",
-      "Descripción": "COCA COLA SIN AZUCAR PET 600MLX06",
-      "Cantidad": 50
-    },
-    {
-      "Código": "250418",
-      "Descripción": "COCA COLA VR296x24",
-      "Cantidad": 40
-    },
-    {
-      "Código": "257079",
-      "Descripción": "FANTA NARANJA PET 300X12 RF",
-      "Cantidad": 60
-    },
-    {
-      "Código": "257051",
-      "Descripción": "FANTA NARANJA PET 3LX4RF",
-      "Cantidad": 120
-    },
-    {
-      "Código": "257049",
-      "Descripción": "FANTA NARANJA PET500x12 RF",
-      "Cantidad": 125
-    },
-    {
-      "Código": "256500",
-      "Descripción": "INCA KOLA  PET 300MLX6-CRCG ET/PR",
-      "Cantidad": 350
-    },
-    {
-      "Código": "250029",
-      "Descripción": "INCA KOLA 192 VRE x24",
-      "Cantidad": 40
-    },
-    {
-      "Código": "252565",
-      "Descripción": "INCA KOLA 400 VR x20",
-      "Cantidad": 80
-    },
-    {
-      "Código": "256813",
-      "Descripción": "INCA KOLA PET 1LX6 RF 2.0",
-      "Cantidad": 360
-    },
-    {
-      "Código": "256790",
-      "Descripción": "INCA KOLA PET 3LX04-RF 2.0",
-      "Cantidad": 240
-    },
-    {
-      "Código": "256817",
-      "Descripción": "INCA KOLA PET 600ML X12 RF 2.0",
-      "Cantidad": 400
-    },
-    {
-      "Código": "250032",
-      "Descripción": "INCA KOLA VR 1000 x12",
-      "Cantidad": 60
-    },
-    {
-      "Código": "752114",
-      "Descripción": "MONSTER ENERGY GREEN ZERO SUGAR 473MLX4",
-      "Cantidad": 60
-    },
-    {
-      "Código": "751567",
-      "Descripción": "MONSTER ENERGY MANGO LOCO 473MLX4",
-      "Cantidad": 60
-    },
-    {
-      "Código": "257088",
-      "Descripción": "POWERADE FRUTAS PET 600MLX6 HF",
-      "Cantidad": 420
-    },
-    {
-      "Código": "257096",
-      "Descripción": "POWERADE MORA PET 600MLX6 HF",
-      "Cantidad": 630
-    },
-    {
-      "Código": "257075",
-      "Descripción": "SAN LUIS EXPRIM ARANDANO PET 625MLX15",
-      "Cantidad": 36
-    },
-    {
-      "Código": "256970",
-      "Descripción": "SAN LUIS EXPRIM MANZANA C/G 625MLX15",
-      "Cantidad": 90
-    },
-    {
-      "Código": "256905",
-      "Descripción": "SPRITE PET 2.25 X06  RF",
-      "Cantidad": 60
-    },
-    {
-      "Código": "256919",
-      "Descripción": "SPRITE PET500x12 RF",
-      "Cantidad": 125
-    }
-  ]
+  "fecha_ingresos": "02/12/2026",
+  "nuevos_ingresos": []
 }
