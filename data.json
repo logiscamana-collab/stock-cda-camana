@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:20:19",
+  "updated_at": "2026-12-03T17:34:28",
   "source": "11 BEBIDA CAMANA NOVIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -790,7 +790,7 @@
       "BASIS": 5798,
       "SAP": 257079,
       "DESCRIPCIÓN": "FANTA NARANJA PET 300X12 RF ",
-      "STOCK PT": 42.92,
+      "STOCK PT": -6.08,
       "Familia": "Fanta",
       "Status": "En circulación"
     },
