@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:41:19",
+  "updated_at": "2026-12-04T12:43:00",
   "source": "11 BEBIDA CAMANA NOVIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -334,7 +334,7 @@
       "BASIS": 6181,
       "SAP": 256671,
       "DESCRIPCIÓN": "COCA COLA  PR 2L X 8  RF",
-      "STOCK PT": 2.13,
+      "STOCK PT": 3.13,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -726,7 +726,7 @@
       "BASIS": 559,
       "SAP": 257020,
       "DESCRIPCIÓN": "FANTA MANZANA VERDE PET 300MLX06",
-      "STOCK PT": 1,
+      "STOCK PT": 0,
       "Familia": "Fanta",
       "Status": "Retirar"
     },
@@ -734,7 +734,7 @@
       "BASIS": 770,
       "SAP": 257003,
       "DESCRIPCIÓN": "FANTA MANZANA VERDE PET 500MLX12",
-      "STOCK PT": -0.08,
+      "STOCK PT": 0.08,
       "Familia": "Fanta",
       "Status": "Retirar"
     },
@@ -790,7 +790,7 @@
       "BASIS": 5798,
       "SAP": 257079,
       "DESCRIPCIÓN": "FANTA NARANJA PET 300X12 RF ",
-      "STOCK PT": -1.42,
+      "STOCK PT": 0.58,
       "Familia": "Fanta",
       "Status": "En circulación"
     },
@@ -838,7 +838,7 @@
       "BASIS": 691,
       "SAP": 257049,
       "DESCRIPCIÓN": "FANTA NARANJA PET500x12 RF",
-      "STOCK PT": 608.42,
+      "STOCK PT": 608.33,
       "Familia": "Fanta",
       "Status": "En circulación"
     },
@@ -1342,7 +1342,7 @@
       "BASIS": 101,
       "SAP": 256821,
       "DESCRIPCIÓN": "INCA KOLA REF PET 2LX8 RF 2.0",
-      "STOCK PT": 1.63,
+      "STOCK PT": 1.13,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -2005,6 +2005,11 @@
       "Código": "256759",
       "Descripción": "COCA COLA PET 600MLX12 RF",
       "Cantidad": 400
+    },
+    {
+      "Código": "257079",
+      "Descripción": "FANTA NARANJA PET 300X12 RF",
+      "Cantidad": 1
     },
     {
       "Código": "257049",
