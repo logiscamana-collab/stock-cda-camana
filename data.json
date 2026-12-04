@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:55:12",
+  "updated_at": "2026-12-04T08:09:42",
   "source": "11 BEBIDA CAMANA NOVIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -1984,92 +1984,6 @@
     "Status": "En circulación",
     "Familia": "Todos"
   },
-  "fecha_ingresos": "03/12/2026",
-  "nuevos_ingresos": [
-    {
-      "Código": "250416",
-      "Descripción": "COCA COLA 192 VRE x24",
-      "Cantidad": 80
-    },
-    {
-      "Código": "257154",
-      "Descripción": "COCA COLA SIN AZUCAR PET 600MLX06",
-      "Cantidad": 200
-    },
-    {
-      "Código": "250421",
-      "Descripción": "COCA COLA VR1000x12",
-      "Cantidad": 60
-    },
-    {
-      "Código": "250681",
-      "Descripción": "COCA COLA VR1500x08",
-      "Cantidad": 210
-    },
-    {
-      "Código": "256995",
-      "Descripción": "FDV BEB DURAZNO TPA 970MLX12",
-      "Cantidad": 17
-    },
-    {
-      "Código": "254898",
-      "Descripción": "FRUGOS BEBIDA DURAZNO  TBA ML 235 X 24",
-      "Cantidad": 84
-    },
-    {
-      "Código": "256817",
-      "Descripción": "INCA KOLA PET 600ML X12 RF 2.0",
-      "Cantidad": 200
-    },
-    {
-      "Código": "250032",
-      "Descripción": "INCA KOLA VR 1000 x12",
-      "Cantidad": 300
-    },
-    {
-      "Código": "250033",
-      "Descripción": "INCA KOLA VR 1500 x08",
-      "Cantidad": 120
-    },
-    {
-      "Código": "256899",
-      "Descripción": "POWERADE MARACUYA PET 600ML X06",
-      "Cantidad": 90
-    },
-    {
-      "Código": "257096",
-      "Descripción": "POWERADE MORA PET 600MLX6 HF",
-      "Cantidad": 210
-    },
-    {
-      "Código": "252323",
-      "Descripción": "SAN LUIS CON GAS PET625x15",
-      "Cantidad": 90
-    },
-    {
-      "Código": "256971",
-      "Descripción": "SAN LUIS EXPRIM MARACUYA C/G 625MLX15",
-      "Cantidad": 18
-    },
-    {
-      "Código": "251604",
-      "Descripción": "SAN LUIS S/G PNR 1.5 LTX6",
-      "Cantidad": 336
-    },
-    {
-      "Código": "256783",
-      "Descripción": "SAN LUIS SIN GAS PET 750 MLX15 ET",
-      "Cantidad": 240
-    },
-    {
-      "Código": "252348",
-      "Descripción": "SAN LUIS SPORT SIN GAS PFM 1000",
-      "Cantidad": 240
-    },
-    {
-      "Código": "256905",
-      "Descripción": "SPRITE PET 2.25 X06  RF",
-      "Cantidad": 60
-    }
-  ]
+  "fecha_ingresos": "04/12/2026",
+  "nuevos_ingresos": []
 }
