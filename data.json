@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:04:41",
+  "updated_at": "2026-12-04T12:41:19",
   "source": "11 BEBIDA CAMANA NOVIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -334,7 +334,7 @@
       "BASIS": 6181,
       "SAP": 256671,
       "DESCRIPCIÓN": "COCA COLA  PR 2L X 8  RF",
-      "STOCK PT": 2.63,
+      "STOCK PT": 2.13,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -734,7 +734,7 @@
       "BASIS": 770,
       "SAP": 257003,
       "DESCRIPCIÓN": "FANTA MANZANA VERDE PET 500MLX12",
-      "STOCK PT": 0,
+      "STOCK PT": -0.08,
       "Familia": "Fanta",
       "Status": "Retirar"
     },
@@ -790,7 +790,7 @@
       "BASIS": 5798,
       "SAP": 257079,
       "DESCRIPCIÓN": "FANTA NARANJA PET 300X12 RF ",
-      "STOCK PT": -0.42,
+      "STOCK PT": -1.42,
       "Familia": "Fanta",
       "Status": "En circulación"
     },
