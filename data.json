@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T09:27:16",
+  "updated_at": "2026-12-05T11:26:59",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -142,7 +142,7 @@
       "BASIS": 39,
       "SAP": 257112,
       "DESCRIPCIÓN": "SAN LUIS SIN GAS PET 3LX06",
-      "STOCK PT": 992.33,
+      "STOCK PT": 1892.33,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -502,7 +502,7 @@
       "BASIS": 1025,
       "SAP": 250421,
       "DESCRIPCIÓN": "COCA COLA VR1000x12",
-      "STOCK PT": 321.67,
+      "STOCK PT": 441.67,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -510,7 +510,7 @@
       "BASIS": 1038,
       "SAP": 250681,
       "DESCRIPCIÓN": "COCA COLA VR1500x08",
-      "STOCK PT": 563.13,
+      "STOCK PT": 743.13,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -518,7 +518,7 @@
       "BASIS": 1023,
       "SAP": 250418,
       "DESCRIPCIÓN": "COCA COLA VR296x24",
-      "STOCK PT": 154.83,
+      "STOCK PT": 194.83,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -1158,7 +1158,7 @@
       "BASIS": 2055,
       "SAP": 256567,
       "DESCRIPCIÓN": "FRUGOS DEL VALLE FRESH PET 500MLX12",
-      "STOCK PT": 212.92,
+      "STOCK PT": 352.92,
       "Familia": "Frugos / Fresh",
       "Status": "En circulación"
     },
@@ -1230,7 +1230,7 @@
       "BASIS": 2037,
       "SAP": 256500,
       "DESCRIPCIÓN": "INCA KOLA  PET 300MLX6-CRCG ET/PR ",
-      "STOCK PT": 674.67,
+      "STOCK PT": 1024.67,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1302,7 +1302,7 @@
       "BASIS": 540,
       "SAP": 256816,
       "DESCRIPCIÓN": "INCA KOLA PET 2.5LX6 RF 2.0",
-      "STOCK PT": 1780,
+      "STOCK PT": 1972,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1326,7 +1326,7 @@
       "BASIS": 593,
       "SAP": 256817,
       "DESCRIPCIÓN": "INCA KOLA PET 600ML X12 RF 2.0",
-      "STOCK PT": 2362,
+      "STOCK PT": 2762,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -2002,6 +2002,21 @@
       "Cantidad": 600
     },
     {
+      "Código": "250421",
+      "Descripción": "COCA COLA VR1000x12",
+      "Cantidad": 120
+    },
+    {
+      "Código": "250681",
+      "Descripción": "COCA COLA VR1500x08",
+      "Cantidad": 180
+    },
+    {
+      "Código": "250418",
+      "Descripción": "COCA COLA VR296x24",
+      "Cantidad": 40
+    },
+    {
       "Código": "257079",
       "Descripción": "FANTA NARANJA PET 300X12 RF",
       "Cantidad": 182
@@ -2017,9 +2032,29 @@
       "Cantidad": 84
     },
     {
+      "Código": "256567",
+      "Descripción": "FRUGOS DEL VALLE FRESH PET 500MLX12",
+      "Cantidad": 140
+    },
+    {
+      "Código": "256500",
+      "Descripción": "INCA KOLA  PET 300MLX6-CRCG ET/PR",
+      "Cantidad": 350
+    },
+    {
       "Código": "256809",
       "Descripción": "INCA KOLA PET 1.5LX6 RF 2.0",
       "Cantidad": 24
+    },
+    {
+      "Código": "256816",
+      "Descripción": "INCA KOLA PET 2.5LX6 RF 2.0",
+      "Cantidad": 192
+    },
+    {
+      "Código": "256817",
+      "Descripción": "INCA KOLA PET 600ML X12 RF 2.0",
+      "Cantidad": 400
     },
     {
       "Código": "257157",
@@ -2075,6 +2110,11 @@
       "Código": "254780",
       "Descripción": "SAN LUIS SIN GAS 500ML PET X12",
       "Cantidad": 280
+    },
+    {
+      "Código": "257112",
+      "Descripción": "SAN LUIS SIN GAS PET 3LX06",
+      "Cantidad": 900
     },
     {
       "Código": "256783",
