@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:47:24",
+  "updated_at": "2026-12-07T17:06:51",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -142,7 +142,7 @@
       "BASIS": 39,
       "SAP": 257112,
       "DESCRIPCIÓN": "SAN LUIS SIN GAS PET 3LX06",
-      "STOCK PT": 1643.83,
+      "STOCK PT": 1598.83,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -1398,7 +1398,7 @@
       "BASIS": 155,
       "SAP": 250033,
       "DESCRIPCIÓN": "INCA KOLA VR 1500 x08",
-      "STOCK PT": 659.25,
+      "STOCK PT": 645.25,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
