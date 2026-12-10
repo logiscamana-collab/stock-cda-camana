@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:10:01",
+  "updated_at": "2026-12-10T08:06:05",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -1984,77 +1984,6 @@
     "Status": "En circulación",
     "Familia": "Todos"
   },
-  "fecha_ingresos": "09/12/2026",
-  "nuevos_ingresos": [
-    {
-      "Código": "256759",
-      "Descripción": "COCA COLA PET 600MLX12 RF",
-      "Cantidad": 400
-    },
-    {
-      "Código": "257069",
-      "Descripción": "FANTA NARANJA VR 296x24 RF",
-      "Cantidad": 40
-    },
-    {
-      "Código": "252565",
-      "Descripción": "INCA KOLA 400 VR x20",
-      "Cantidad": 80
-    },
-    {
-      "Código": "256816",
-      "Descripción": "INCA KOLA PET 2.5LX6 RF 2.0",
-      "Cantidad": 96
-    },
-    {
-      "Código": "256790",
-      "Descripción": "INCA KOLA PET 3LX04-RF 2.0",
-      "Cantidad": 240
-    },
-    {
-      "Código": "256817",
-      "Descripción": "INCA KOLA PET 600ML X12 RF 2.0",
-      "Cantidad": 400
-    },
-    {
-      "Código": "250033",
-      "Descripción": "INCA KOLA VR 1500 x08",
-      "Cantidad": 60
-    },
-    {
-      "Código": "257088",
-      "Descripción": "POWERADE FRUTAS PET 600MLX6 HF",
-      "Cantidad": 420
-    },
-    {
-      "Código": "257096",
-      "Descripción": "POWERADE MORA PET 600MLX6 HF",
-      "Cantidad": 210
-    },
-    {
-      "Código": "257075",
-      "Descripción": "SAN LUIS EXPRIM ARANDANO PET 625MLX15",
-      "Cantidad": 90
-    },
-    {
-      "Código": "250736",
-      "Descripción": "SAN LUIS SIN GAS B&B 20x01",
-      "Cantidad": 50
-    },
-    {
-      "Código": "257087",
-      "Descripción": "SAN LUIS SIN GAS BID NO RET PET 7LTX1 - TR",
-      "Cantidad": 252
-    },
-    {
-      "Código": "257112",
-      "Descripción": "SAN LUIS SIN GAS PET 3LX06",
-      "Cantidad": 540
-    },
-    {
-      "Código": "256783",
-      "Descripción": "SAN LUIS SIN GAS PET 750 MLX15 ET",
-      "Cantidad": 120
-    }
-  ]
+  "fecha_ingresos": "10/12/2026",
+  "nuevos_ingresos": []
 }
