@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:06:05",
+  "updated_at": "2026-12-10T12:13:09",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -1854,7 +1854,7 @@
       "BASIS": 22,
       "SAP": 257097,
       "DESCRIPCIÓN": "POWERADE MORA PET 1LX6 RF HF",
-      "STOCK PT": 229.67,
+      "STOCK PT": 349.67,
       "Familia": "Powerade",
       "Status": "En circulación"
     },
@@ -1878,7 +1878,7 @@
       "BASIS": 20,
       "SAP": 257096,
       "DESCRIPCIÓN": "POWERADE MORA PET 600MLX6 HF",
-      "STOCK PT": 1083.83,
+      "STOCK PT": 873.83,
       "Familia": "Powerade",
       "Status": "En circulación"
     },
@@ -1985,5 +1985,11 @@
     "Familia": "Todos"
   },
   "fecha_ingresos": "10/12/2026",
-  "nuevos_ingresos": []
+  "nuevos_ingresos": [
+    {
+      "Código": "257097",
+      "Descripción": "POWERADE MORA PET 1LX6 RF HF",
+      "Cantidad": 120
+    }
+  ]
 }
