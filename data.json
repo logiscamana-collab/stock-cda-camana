@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T20:28:51",
+  "updated_at": "2026-12-16T09:06:46",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -1984,107 +1984,6 @@
     "Status": "En circulación",
     "Familia": "Todos"
   },
-  "fecha_ingresos": "15/12/2026",
-  "nuevos_ingresos": [
-    {
-      "Código": "250416",
-      "Descripción": "COCA COLA 192 VRE x24",
-      "Cantidad": 40
-    },
-    {
-      "Código": "252566",
-      "Descripción": "COCA COLA 400 VR x20",
-      "Cantidad": 40
-    },
-    {
-      "Código": "256660",
-      "Descripción": "COCA COLA PET 2.5 LX6 RF.",
-      "Cantidad": 960
-    },
-    {
-      "Código": "256524",
-      "Descripción": "COCA COLA PET 3LT X4 RF",
-      "Cantidad": 240
-    },
-    {
-      "Código": "256759",
-      "Descripción": "COCA COLA PET 600MLX12 RF",
-      "Cantidad": 400
-    },
-    {
-      "Código": "250418",
-      "Descripción": "COCA COLA VR296x24",
-      "Cantidad": 40
-    },
-    {
-      "Código": "257079",
-      "Descripción": "FANTA NARANJA PET 300X12 RF",
-      "Cantidad": 182
-    },
-    {
-      "Código": "256419",
-      "Descripción": "FRUGOS BEBIDA DZ. PT 1000X6",
-      "Cantidad": 28
-    },
-    {
-      "Código": "252565",
-      "Descripción": "INCA KOLA 400 VR x20",
-      "Cantidad": 40
-    },
-    {
-      "Código": "256813",
-      "Descripción": "INCA KOLA PET 1LX6 RF 2.0",
-      "Cantidad": 120
-    },
-    {
-      "Código": "256816",
-      "Descripción": "INCA KOLA PET 2.5LX6 RF 2.0",
-      "Cantidad": 912
-    },
-    {
-      "Código": "256790",
-      "Descripción": "INCA KOLA PET 3LX04-RF 2.0",
-      "Cantidad": 240
-    },
-    {
-      "Código": "256817",
-      "Descripción": "INCA KOLA PET 600ML X12 RF 2.0",
-      "Cantidad": 600
-    },
-    {
-      "Código": "250033",
-      "Descripción": "INCA KOLA VR 1500 x08",
-      "Cantidad": 150
-    },
-    {
-      "Código": "257075",
-      "Descripción": "SAN LUIS EXPRIM ARANDANO PET 625MLX15",
-      "Cantidad": 90
-    },
-    {
-      "Código": "256970",
-      "Descripción": "SAN LUIS EXPRIM MANZANA C/G 625MLX15",
-      "Cantidad": 90
-    },
-    {
-      "Código": "256783",
-      "Descripción": "SAN LUIS SIN GAS PET 750 MLX15 ET",
-      "Cantidad": 240
-    },
-    {
-      "Código": "252348",
-      "Descripción": "SAN LUIS SPORT SIN GAS PFM 1000",
-      "Cantidad": 720
-    },
-    {
-      "Código": "256905",
-      "Descripción": "SPRITE PET 2.25 X06  RF",
-      "Cantidad": 120
-    },
-    {
-      "Código": "256919",
-      "Descripción": "SPRITE PET500x12 RF",
-      "Cantidad": 125
-    }
-  ]
+  "fecha_ingresos": "16/12/2026",
+  "nuevos_ingresos": []
 }
