@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:30:06",
+  "updated_at": "2026-12-17T08:56:20",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -1984,82 +1984,6 @@
     "Status": "En circulación",
     "Familia": "Todos"
   },
-  "fecha_ingresos": "16/12/2026",
-  "nuevos_ingresos": [
-    {
-      "Código": "256668",
-      "Descripción": "COCA COLA 1.0 PET PQX6 RF",
-      "Cantidad": 360
-    },
-    {
-      "Código": "256660",
-      "Descripción": "COCA COLA PET 2.5 LX6 RF.",
-      "Cantidad": 480
-    },
-    {
-      "Código": "256759",
-      "Descripción": "COCA COLA PET 600MLX12 RF",
-      "Cantidad": 200
-    },
-    {
-      "Código": "250681",
-      "Descripción": "COCA COLA VR1500x08",
-      "Cantidad": 120
-    },
-    {
-      "Código": "257050",
-      "Descripción": "FANTA NARANJA PET 2.25X06 RF",
-      "Cantidad": 60
-    },
-    {
-      "Código": "256419",
-      "Descripción": "FRUGOS BEBIDA DZ. PT 1000X6",
-      "Cantidad": 28
-    },
-    {
-      "Código": "256740",
-      "Descripción": "FRUGOS DEL VALLE FRESH NARANJA PET 3 LT X4",
-      "Cantidad": 20
-    },
-    {
-      "Código": "256567",
-      "Descripción": "FRUGOS DEL VALLE FRESH PET 500MLX12",
-      "Cantidad": 140
-    },
-    {
-      "Código": "256599",
-      "Descripción": "FRUGOS FR NAR PET 1.5X6",
-      "Cantidad": 28
-    },
-    {
-      "Código": "256960",
-      "Descripción": "FURY GOLD STRIKE PET 350MLX12",
-      "Cantidad": 32
-    },
-    {
-      "Código": "252565",
-      "Descripción": "INCA KOLA 400 VR x20",
-      "Cantidad": 80
-    },
-    {
-      "Código": "256809",
-      "Descripción": "INCA KOLA PET 1.5LX6 RF 2.0",
-      "Cantidad": 24
-    },
-    {
-      "Código": "256816",
-      "Descripción": "INCA KOLA PET 2.5LX6 RF 2.0",
-      "Cantidad": 192
-    },
-    {
-      "Código": "251604",
-      "Descripción": "SAN LUIS S/G PNR 1.5 LTX6",
-      "Cantidad": 672
-    },
-    {
-      "Código": "256783",
-      "Descripción": "SAN LUIS SIN GAS PET 750 MLX15 ET",
-      "Cantidad": 240
-    }
-  ]
+  "fecha_ingresos": "17/12/2026",
+  "nuevos_ingresos": []
 }
