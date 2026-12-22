@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:10:07",
+  "updated_at": "2026-12-22T18:35:09",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -46,7 +46,7 @@
       "BASIS": 5826,
       "SAP": 257075,
       "DESCRIPCIÓN": "SAN LUIS EXPRIM ARANDANO PET 625MLX15",
-      "STOCK PT": 178.87,
+      "STOCK PT": 88.87,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -142,7 +142,7 @@
       "BASIS": 39,
       "SAP": 257112,
       "DESCRIPCIÓN": "SAN LUIS SIN GAS PET 3LX06",
-      "STOCK PT": 938.33,
+      "STOCK PT": 533.33,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -398,7 +398,7 @@
       "BASIS": 5242,
       "SAP": 256660,
       "DESCRIPCIÓN": "COCA COLA PET 2.5 LX6 RF.",
-      "STOCK PT": 2370.17,
+      "STOCK PT": 1650.17,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -414,7 +414,7 @@
       "BASIS": 1627,
       "SAP": 256524,
       "DESCRIPCIÓN": "COCA COLA PET 3LT X4 RF ",
-      "STOCK PT": 429.5,
+      "STOCK PT": 669.5,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -422,7 +422,7 @@
       "BASIS": 910,
       "SAP": 256759,
       "DESCRIPCIÓN": "COCA COLA PET 600MLX12 RF",
-      "STOCK PT": 545.25,
+      "STOCK PT": 945.25,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -486,7 +486,7 @@
       "BASIS": 2206,
       "SAP": 257154,
       "DESCRIPCIÓN": "COCA COLA SIN AZUCAR PET 600MLX06",
-      "STOCK PT": 15.5,
+      "STOCK PT": 215.5,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -510,7 +510,7 @@
       "BASIS": 1038,
       "SAP": 250681,
       "DESCRIPCIÓN": "COCA COLA VR1500x08",
-      "STOCK PT": 135.5,
+      "STOCK PT": 375.5,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -806,7 +806,7 @@
       "BASIS": 689,
       "SAP": 257051,
       "DESCRIPCIÓN": "FANTA NARANJA PET 3LX4RF",
-      "STOCK PT": -66.75,
+      "STOCK PT": 52.25,
       "Familia": "Fanta",
       "Status": "En circulación"
     },
@@ -846,7 +846,7 @@
       "BASIS": 691,
       "SAP": 257049,
       "DESCRIPCIÓN": "FANTA NARANJA PET500x12 RF",
-      "STOCK PT": -44.33,
+      "STOCK PT": 454.67,
       "Familia": "Fanta",
       "Status": "En circulación"
     },
@@ -870,7 +870,7 @@
       "BASIS": 562,
       "SAP": 257069,
       "DESCRIPCIÓN": "FANTA NARANJA VR 296x24 RF",
-      "STOCK PT": 103.04,
+      "STOCK PT": 63.040000000000006,
       "Familia": "Fanta",
       "Status": "En circulación"
     },
@@ -1238,7 +1238,7 @@
       "BASIS": 2037,
       "SAP": 256500,
       "DESCRIPCIÓN": "INCA KOLA  PET 300MLX6-CRCG ET/PR ",
-      "STOCK PT": 271.67,
+      "STOCK PT": 621.67,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1262,7 +1262,7 @@
       "BASIS": 123,
       "SAP": 250029,
       "DESCRIPCIÓN": "INCA KOLA 192 VRE x24",
-      "STOCK PT": 89.17,
+      "STOCK PT": 169.17,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1326,7 +1326,7 @@
       "BASIS": 291,
       "SAP": 256790,
       "DESCRIPCIÓN": "INCA KOLA PET 3LX04-RF 2.0",
-      "STOCK PT": 1119.5,
+      "STOCK PT": 639.5,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1334,7 +1334,7 @@
       "BASIS": 593,
       "SAP": 256817,
       "DESCRIPCIÓN": "INCA KOLA PET 600ML X12 RF 2.0",
-      "STOCK PT": 362.17,
+      "STOCK PT": 862.17,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1406,7 +1406,7 @@
       "BASIS": 155,
       "SAP": 250033,
       "DESCRIPCIÓN": "INCA KOLA VR 1500 x08",
-      "STOCK PT": 489.25,
+      "STOCK PT": 399.25,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1950,7 +1950,7 @@
       "BASIS": 949,
       "SAP": 256905,
       "DESCRIPCIÓN": "SPRITE PET 2.25 X06  RF",
-      "STOCK PT": 201.33,
+      "STOCK PT": 141.33,
       "Familia": "Sprite",
       "Status": "En circulación"
     },
