@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:05:49",
+  "updated_at": "2026-12-22T12:05:02",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -70,7 +70,7 @@
       "BASIS": 847,
       "SAP": 256970,
       "DESCRIPCIÓN": "SAN LUIS EXPRIM MANZANA C/G 625MLX15",
-      "STOCK PT": 73.13,
+      "STOCK PT": 163.13,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -126,7 +126,7 @@
       "BASIS": 1714,
       "SAP": 250736,
       "DESCRIPCIÓN": "SAN LUIS SIN GAS B&B 20x01",
-      "STOCK PT": 61,
+      "STOCK PT": 111,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -134,7 +134,7 @@
       "BASIS": 5831,
       "SAP": 257087,
       "DESCRIPCIÓN": "SAN LUIS SIN GAS BID NO RET PET 7LTX1 - TR",
-      "STOCK PT": 15,
+      "STOCK PT": 351,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -198,7 +198,7 @@
       "BASIS": 1892,
       "SAP": 252348,
       "DESCRIPCIÓN": "SAN LUIS SPORT SIN GAS PFM 1000",
-      "STOCK PT": 203.67,
+      "STOCK PT": 443.67,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -342,7 +342,7 @@
       "BASIS": 6179,
       "SAP": 256668,
       "DESCRIPCIÓN": "COCA COLA 1.0 PET PQX6 RF",
-      "STOCK PT": 244.33,
+      "STOCK PT": 364.33,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -398,7 +398,7 @@
       "BASIS": 5242,
       "SAP": 256660,
       "DESCRIPCIÓN": "COCA COLA PET 2.5 LX6 RF.",
-      "STOCK PT": 546.17,
+      "STOCK PT": 930.17,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -406,7 +406,7 @@
       "BASIS": 301,
       "SAP": 256499,
       "DESCRIPCIÓN": "COCA COLA PET 300MLX6-CRCG ET/PR  ",
-      "STOCK PT": 227.5,
+      "STOCK PT": 377.5,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -414,7 +414,7 @@
       "BASIS": 1627,
       "SAP": 256524,
       "DESCRIPCIÓN": "COCA COLA PET 3LT X4 RF ",
-      "STOCK PT": 69.5,
+      "STOCK PT": 429.5,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -422,7 +422,7 @@
       "BASIS": 910,
       "SAP": 256759,
       "DESCRIPCIÓN": "COCA COLA PET 600MLX12 RF",
-      "STOCK PT": 945.25,
+      "STOCK PT": 545.25,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -486,7 +486,7 @@
       "BASIS": 2206,
       "SAP": 257154,
       "DESCRIPCIÓN": "COCA COLA SIN AZUCAR PET 600MLX06",
-      "STOCK PT": 215.5,
+      "STOCK PT": 15.5,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -510,7 +510,7 @@
       "BASIS": 1038,
       "SAP": 250681,
       "DESCRIPCIÓN": "COCA COLA VR1500x08",
-      "STOCK PT": 375.5,
+      "STOCK PT": 135.5,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -558,7 +558,7 @@
       "BASIS": 832,
       "SAP": 256960,
       "DESCRIPCIÓN": "FURY GOLD STRIKE PET 350MLX12",
-      "STOCK PT": 13.33,
+      "STOCK PT": 77.33,
       "Familia": "Energizante",
       "Status": "En circulación"
     },
@@ -790,7 +790,7 @@
       "BASIS": 695,
       "SAP": 257050,
       "DESCRIPCIÓN": "FANTA NARANJA PET 2.25X06 RF",
-      "STOCK PT": 29.33,
+      "STOCK PT": 149.33,
       "Familia": "Fanta",
       "Status": "En circulación"
     },
@@ -806,7 +806,7 @@
       "BASIS": 689,
       "SAP": 257051,
       "DESCRIPCIÓN": "FANTA NARANJA PET 3LX4RF",
-      "STOCK PT": 52.25,
+      "STOCK PT": -66.75,
       "Familia": "Fanta",
       "Status": "En circulación"
     },
@@ -846,7 +846,7 @@
       "BASIS": 691,
       "SAP": 257049,
       "DESCRIPCIÓN": "FANTA NARANJA PET500x12 RF",
-      "STOCK PT": 454.67,
+      "STOCK PT": -44.33,
       "Familia": "Fanta",
       "Status": "En circulación"
     },
@@ -1070,7 +1070,7 @@
       "BASIS": 5211,
       "SAP": 256419,
       "DESCRIPCIÓN": "FRUGOS BEBIDA DZ. PT 1000X6",
-      "STOCK PT": 4.33,
+      "STOCK PT": 32.33,
       "Familia": "Frugos / Fresh",
       "Status": "En circulación"
     },
@@ -1238,7 +1238,7 @@
       "BASIS": 2037,
       "SAP": 256500,
       "DESCRIPCIÓN": "INCA KOLA  PET 300MLX6-CRCG ET/PR ",
-      "STOCK PT": 621.67,
+      "STOCK PT": 271.67,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1262,7 +1262,7 @@
       "BASIS": 123,
       "SAP": 250029,
       "DESCRIPCIÓN": "INCA KOLA 192 VRE x24",
-      "STOCK PT": 169.17,
+      "STOCK PT": 89.17,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1294,7 +1294,7 @@
       "BASIS": 537,
       "SAP": 256813,
       "DESCRIPCIÓN": "INCA KOLA PET 1LX6 RF 2.0",
-      "STOCK PT": 191.17,
+      "STOCK PT": 311.17,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1334,7 +1334,7 @@
       "BASIS": 593,
       "SAP": 256817,
       "DESCRIPCIÓN": "INCA KOLA PET 600ML X12 RF 2.0",
-      "STOCK PT": 862.17,
+      "STOCK PT": 362.17,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1406,7 +1406,7 @@
       "BASIS": 155,
       "SAP": 250033,
       "DESCRIPCIÓN": "INCA KOLA VR 1500 x08",
-      "STOCK PT": 159.25,
+      "STOCK PT": 309.25,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1838,7 +1838,7 @@
       "BASIS": 661,
       "SAP": 256899,
       "DESCRIPCIÓN": "POWERADE MARACUYA PET 600ML X06",
-      "STOCK PT": 1.33,
+      "STOCK PT": 45.33,
       "Familia": "Powerade",
       "Status": "En circulación"
     },
@@ -1862,7 +1862,7 @@
       "BASIS": 22,
       "SAP": 257097,
       "DESCRIPCIÓN": "POWERADE MORA PET 1LX6 RF HF",
-      "STOCK PT": 125.17,
+      "STOCK PT": 365.17,
       "Familia": "Powerade",
       "Status": "En circulación"
     },
@@ -1886,7 +1886,7 @@
       "BASIS": 20,
       "SAP": 257096,
       "DESCRIPCIÓN": "POWERADE MORA PET 600MLX6 HF",
-      "STOCK PT": 291.33,
+      "STOCK PT": 711.33,
       "Familia": "Powerade",
       "Status": "En circulación"
     },
@@ -1894,7 +1894,7 @@
       "BASIS": 19,
       "SAP": 257095,
       "DESCRIPCIÓN": "POWERADE MULTIFRUTAS PET 1LX06 HF",
-      "STOCK PT": 202.83,
+      "STOCK PT": 322.83,
       "Familia": "Powerade",
       "Status": "En circulación"
     },
@@ -1950,7 +1950,7 @@
       "BASIS": 949,
       "SAP": 256905,
       "DESCRIPCIÓN": "SPRITE PET 2.25 X06  RF",
-      "STOCK PT": 21.33,
+      "STOCK PT": -37.67,
       "Familia": "Sprite",
       "Status": "En circulación"
     },
@@ -1958,7 +1958,7 @@
       "BASIS": 960,
       "SAP": 256921,
       "DESCRIPCIÓN": "SPRITE PET 300MLX6 REFORMULADA",
-      "STOCK PT": 0.33,
+      "STOCK PT": 49.33,
       "Familia": "Sprite",
       "Status": "En circulación"
     },
@@ -1993,5 +1993,96 @@
     "Familia": "Todos"
   },
   "fecha_ingresos": "22/12/2026",
-  "nuevos_ingresos": []
+  "nuevos_ingresos": [
+    {
+      "Código": "256668",
+      "Descripción": "COCA COLA 1.0 PET PQX6 RF",
+      "Cantidad": 120
+    },
+    {
+      "Código": "256660",
+      "Descripción": "COCA COLA PET 2.5 LX6 RF.",
+      "Cantidad": 384
+    },
+    {
+      "Código": "256499",
+      "Descripción": "COCA COLA PET 300MLX6-CRCG ET/PR",
+      "Cantidad": 150
+    },
+    {
+      "Código": "256524",
+      "Descripción": "COCA COLA PET 3LT X4 RF",
+      "Cantidad": 600
+    },
+    {
+      "Código": "257050",
+      "Descripción": "FANTA NARANJA PET 2.25X06 RF",
+      "Cantidad": 120
+    },
+    {
+      "Código": "256419",
+      "Descripción": "FRUGOS BEBIDA DZ. PT 1000X6",
+      "Cantidad": 28
+    },
+    {
+      "Código": "256960",
+      "Descripción": "FURY GOLD STRIKE PET 350MLX12",
+      "Cantidad": 64
+    },
+    {
+      "Código": "256813",
+      "Descripción": "INCA KOLA PET 1LX6 RF 2.0",
+      "Cantidad": 120
+    },
+    {
+      "Código": "250033",
+      "Descripción": "INCA KOLA VR 1500 x08",
+      "Cantidad": 150
+    },
+    {
+      "Código": "256899",
+      "Descripción": "POWERADE MARACUYA PET 600ML X06",
+      "Cantidad": 45
+    },
+    {
+      "Código": "257097",
+      "Descripción": "POWERADE MORA PET 1LX6 RF HF",
+      "Cantidad": 240
+    },
+    {
+      "Código": "257096",
+      "Descripción": "POWERADE MORA PET 600MLX6 HF",
+      "Cantidad": 420
+    },
+    {
+      "Código": "257095",
+      "Descripción": "POWERADE MULTIFRUTAS PET 1LX06 HF",
+      "Cantidad": 120
+    },
+    {
+      "Código": "256970",
+      "Descripción": "SAN LUIS EXPRIM MANZANA C/G 625MLX15",
+      "Cantidad": 90
+    },
+    {
+      "Código": "250736",
+      "Descripción": "SAN LUIS SIN GAS B&B 20x01",
+      "Cantidad": 50
+    },
+    {
+      "Código": "257087",
+      "Descripción": "SAN LUIS SIN GAS BID NO RET PET 7LTX1 - TR",
+      "Cantidad": 336
+    },
+    {
+      "Código": "252348",
+      "Descripción": "SAN LUIS SPORT SIN GAS PFM 1000",
+      "Cantidad": 240
+    },
+    {
+      "Código": "256921",
+      "Descripción": "SPRITE PET 300MLX6 REFORMULADA",
+      "Cantidad": 50
+    }
+  ]
 }
