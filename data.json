@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:44:52",
+  "updated_at": "2026-12-24T08:55:47",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -1992,82 +1992,6 @@
     "Status": "En circulación",
     "Familia": "Todos"
   },
-  "fecha_ingresos": "23/12/2026",
-  "nuevos_ingresos": [
-    {
-      "Código": "256668",
-      "Descripción": "COCA COLA 1.0 PET PQX6 RF",
-      "Cantidad": 120
-    },
-    {
-      "Código": "256524",
-      "Descripción": "COCA COLA PET 3LT X4 RF",
-      "Cantidad": 540
-    },
-    {
-      "Código": "250421",
-      "Descripción": "COCA COLA VR1000x12",
-      "Cantidad": 30
-    },
-    {
-      "Código": "257079",
-      "Descripción": "FANTA NARANJA PET 300X12 RF",
-      "Cantidad": 52
-    },
-    {
-      "Código": "256995",
-      "Descripción": "FDV BEB DURAZNO TPA 970MLX12",
-      "Cantidad": 17
-    },
-    {
-      "Código": "256813",
-      "Descripción": "INCA KOLA PET 1LX6 RF 2.0",
-      "Cantidad": 120
-    },
-    {
-      "Código": "256816",
-      "Descripción": "INCA KOLA PET 2.5LX6 RF 2.0",
-      "Cantidad": 288
-    },
-    {
-      "Código": "256790",
-      "Descripción": "INCA KOLA PET 3LX04-RF 2.0",
-      "Cantidad": 360
-    },
-    {
-      "Código": "256817",
-      "Descripción": "INCA KOLA PET 600ML X12 RF 2.0",
-      "Cantidad": 700
-    },
-    {
-      "Código": "250032",
-      "Descripción": "INCA KOLA VR 1000 x12",
-      "Cantidad": 120
-    },
-    {
-      "Código": "250030",
-      "Descripción": "INCA KOLA VR 296 x24",
-      "Cantidad": 40
-    },
-    {
-      "Código": "751315",
-      "Descripción": "MONSTER ENERGY 473MLX4",
-      "Cantidad": 60
-    },
-    {
-      "Código": "256983",
-      "Descripción": "SAN LUIS EXPRIM LIMON PET S/G 625MLX15",
-      "Cantidad": 90
-    },
-    {
-      "Código": "256905",
-      "Descripción": "SPRITE PET 2.25 X06  RF",
-      "Cantidad": 120
-    },
-    {
-      "Código": "256919",
-      "Descripción": "SPRITE PET500x12 RF",
-      "Cantidad": 125
-    }
-  ]
+  "fecha_ingresos": "24/12/2026",
+  "nuevos_ingresos": []
 }
