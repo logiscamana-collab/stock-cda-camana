@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:01:32",
+  "updated_at": "2026-12-27T11:01:38",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -390,7 +390,7 @@
       "BASIS": 6183,
       "SAP": 256673,
       "DESCRIPCIÓN": "COCA COLA PET 1.5LX6 RF",
-      "STOCK PT": 74.67,
+      "STOCK PT": 98.67,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -598,7 +598,7 @@
       "BASIS": 654,
       "SAP": 751750,
       "DESCRIPCIÓN": "MONSTER ENERGY PIPELINE PUNCH 473MLX4",
-      "STOCK PT": 10.75,
+      "STOCK PT": 70.75,
       "Familia": "Energizante",
       "Status": "En circulación"
     },
@@ -1278,7 +1278,7 @@
       "BASIS": 538,
       "SAP": 256809,
       "DESCRIPCIÓN": "INCA KOLA PET 1.5LX6 RF 2.0",
-      "STOCK PT": 71.83,
+      "STOCK PT": 95.83,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -2000,6 +2000,11 @@
       "Cantidad": 120
     },
     {
+      "Código": "256673",
+      "Descripción": "COCA COLA PET 1.5LX6 RF",
+      "Cantidad": 24
+    },
+    {
       "Código": "256660",
       "Descripción": "COCA COLA PET 2.5 LX6 RF.",
       "Cantidad": 288
@@ -2045,6 +2050,11 @@
       "Cantidad": 120
     },
     {
+      "Código": "256809",
+      "Descripción": "INCA KOLA PET 1.5LX6 RF 2.0",
+      "Cantidad": 24
+    },
+    {
       "Código": "256813",
       "Descripción": "INCA KOLA PET 1LX6 RF 2.0",
       "Cantidad": 120
@@ -2073,6 +2083,11 @@
       "Código": "250030",
       "Descripción": "INCA KOLA VR 296 x24",
       "Cantidad": 160
+    },
+    {
+      "Código": "751750",
+      "Descripción": "MONSTER ENERGY PIPELINE PUNCH 473MLX4",
+      "Cantidad": 60
     },
     {
       "Código": "257088",
