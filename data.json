@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:53:31",
+  "updated_at": "2026-12-29T08:06:19",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -1992,72 +1992,6 @@
     "Status": "En circulación",
     "Familia": "Todos"
   },
-  "fecha_ingresos": "28/12/2026",
-  "nuevos_ingresos": [
-    {
-      "Código": "250416",
-      "Descripción": "COCA COLA 192 VRE x24",
-      "Cantidad": 40
-    },
-    {
-      "Código": "252566",
-      "Descripción": "COCA COLA 400 VR x20",
-      "Cantidad": 80
-    },
-    {
-      "Código": "256660",
-      "Descripción": "COCA COLA PET 2.5 LX6 RF.",
-      "Cantidad": 384
-    },
-    {
-      "Código": "256524",
-      "Descripción": "COCA COLA PET 3LT X4 RF",
-      "Cantidad": 360
-    },
-    {
-      "Código": "256759",
-      "Descripción": "COCA COLA PET 600MLX12 RF",
-      "Cantidad": 600
-    },
-    {
-      "Código": "257154",
-      "Descripción": "COCA COLA SIN AZUCAR PET 600MLX06",
-      "Cantidad": 200
-    },
-    {
-      "Código": "257050",
-      "Descripción": "FANTA NARANJA PET 2.25X06 RF",
-      "Cantidad": 120
-    },
-    {
-      "Código": "257049",
-      "Descripción": "FANTA NARANJA PET500x12 RF",
-      "Cantidad": 125
-    },
-    {
-      "Código": "257069",
-      "Descripción": "FANTA NARANJA VR 296x24 RF",
-      "Cantidad": 40
-    },
-    {
-      "Código": "256816",
-      "Descripción": "INCA KOLA PET 2.5LX6 RF 2.0",
-      "Cantidad": 480
-    },
-    {
-      "Código": "257157",
-      "Descripción": "INCA KOLA SIN AZUCAR PET 600MLX06",
-      "Cantidad": 200
-    },
-    {
-      "Código": "257096",
-      "Descripción": "POWERADE MORA PET 600MLX6 HF",
-      "Cantidad": 210
-    },
-    {
-      "Código": "252348",
-      "Descripción": "SAN LUIS SPORT SIN GAS PFM 1000",
-      "Cantidad": 240
-    }
-  ]
+  "fecha_ingresos": "29/12/2026",
+  "nuevos_ingresos": []
 }
