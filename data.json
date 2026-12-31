@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:32:26",
+  "updated_at": "2026-12-31T08:07:07",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -254,7 +254,7 @@
       "BASIS": 357,
       "SAP": 751595,
       "DESCRIPCIÓN": "HEINEKEN BNR 330 MLX06 HNS ",
-      "STOCK PT": 15.5,
+      "STOCK PT": 535.5,
       "Familia": "Cerveza",
       "Status": "En circulación"
     },
@@ -262,7 +262,7 @@
       "BASIS": 968,
       "SAP": 751641,
       "DESCRIPCIÓN": "HEINEKEN LATA 310 MLx6",
-      "STOCK PT": 8.67,
+      "STOCK PT": 1016.67,
       "Familia": "Cerveza",
       "Status": "En circulación"
     },
@@ -278,7 +278,7 @@
       "BASIS": 919,
       "SAP": 751645,
       "DESCRIPCIÓN": "HEINEKEN RGB 600 MLX12",
-      "STOCK PT": 39.75,
+      "STOCK PT": 171.75,
       "Familia": "Cerveza",
       "Status": "En circulación"
     },
@@ -302,7 +302,7 @@
       "BASIS": 360,
       "SAP": 751598,
       "DESCRIPCIÓN": "TRES CRUCES LAG LATA 473MLX06",
-      "STOCK PT": 0.67,
+      "STOCK PT": 881.67,
       "Familia": "Cerveza",
       "Status": "En circulación"
     },
@@ -671,6 +671,38 @@
       "SAP": 403924,
       "DESCRIPCIÓN": "ENVASES VRE AMBAR 650MLX12",
       "STOCK PT": 0,
+      "Familia": "Envase",
+      "Status": "Retirar"
+    },
+    {
+      "BASIS": 0,
+      "SAP": 752106,
+      "DESCRIPCIÓN": "LA CARAVEDO PURO ITALIA 750MLX01",
+      "STOCK PT": 6,
+      "Familia": "Envase",
+      "Status": "Retirar"
+    },
+    {
+      "BASIS": 0,
+      "SAP": 751941,
+      "DESCRIPCIÓN": "LA CARAVEDO PURO TORONTEL BOT 750MLX01",
+      "STOCK PT": 6,
+      "Familia": "Envase",
+      "Status": "Retirar"
+    },
+    {
+      "BASIS": 0,
+      "SAP": 752136,
+      "DESCRIPCIÓN": "PORTON ACHOLADO MACHU PICCHU 750MLX01",
+      "STOCK PT": 6,
+      "Familia": "Envase",
+      "Status": "Retirar"
+    },
+    {
+      "BASIS": 0,
+      "SAP": 752134,
+      "DESCRIPCIÓN": "PORTON QUEBRANTA MACHU PICCHU 750MLX01",
+      "STOCK PT": 6,
       "Familia": "Envase",
       "Status": "Retirar"
     },
@@ -1574,7 +1606,7 @@
       "BASIS": 7772,
       "SAP": 751969,
       "DESCRIPCIÓN": "LA CARAVEDO PURO ACHOLADO BOT 750ML X01 - TR",
-      "STOCK PT": 50,
+      "STOCK PT": 74,
       "Familia": "Licores",
       "Status": "En circulación"
     },
