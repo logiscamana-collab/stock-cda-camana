@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:05:14",
+  "updated_at": "2026-12-31T10:11:31",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -126,7 +126,7 @@
       "BASIS": 1714,
       "SAP": 250736,
       "DESCRIPCIÓN": "SAN LUIS SIN GAS B&B 20x01",
-      "STOCK PT": 39,
+      "STOCK PT": 31,
       "Familia": "Agua",
       "Status": "En circulación"
     },
