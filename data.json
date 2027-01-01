@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:02:00",
+  "updated_at": "2026-12-31T21:03:16",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -62,7 +62,7 @@
       "BASIS": 863,
       "SAP": 256983,
       "DESCRIPCIÓN": "SAN LUIS EXPRIM LIMON PET S/G 625MLX15",
-      "STOCK PT": 140.33,
+      "STOCK PT": 230.33,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -70,7 +70,7 @@
       "BASIS": 847,
       "SAP": 256970,
       "DESCRIPCIÓN": "SAN LUIS EXPRIM MANZANA C/G 625MLX15",
-      "STOCK PT": 98.2,
+      "STOCK PT": 278.2,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -118,7 +118,7 @@
       "BASIS": 1660,
       "SAP": 254780,
       "DESCRIPCIÓN": "SAN LUIS SIN GAS 500ML PET X12",
-      "STOCK PT": 134.92,
+      "STOCK PT": 274.92,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -142,7 +142,7 @@
       "BASIS": 39,
       "SAP": 257112,
       "DESCRIPCIÓN": "SAN LUIS SIN GAS PET 3LX06",
-      "STOCK PT": 568.83,
+      "STOCK PT": 703.83,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -198,7 +198,7 @@
       "BASIS": 1892,
       "SAP": 252348,
       "DESCRIPCIÓN": "SAN LUIS SPORT SIN GAS PFM 1000",
-      "STOCK PT": 241.67,
+      "STOCK PT": 1201.67,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -342,7 +342,7 @@
       "BASIS": 6179,
       "SAP": 256668,
       "DESCRIPCIÓN": "COCA COLA 1.0 PET PQX6 RF",
-      "STOCK PT": 120.83,
+      "STOCK PT": 600.83,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -422,7 +422,7 @@
       "BASIS": 910,
       "SAP": 256759,
       "DESCRIPCIÓN": "COCA COLA PET 600MLX12 RF",
-      "STOCK PT": 1190.08,
+      "STOCK PT": 1990.08,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -630,7 +630,7 @@
       "BASIS": 0,
       "SAP": 257168,
       "DESCRIPCIÓN": "SAN LUIS EXPRIM LIMA C/G PET 625MLX15",
-      "STOCK PT": 86,
+      "STOCK PT": 176,
       "Familia": "Energizante",
       "Status": "En circulación"
     },
@@ -830,7 +830,7 @@
       "BASIS": 5798,
       "SAP": 257079,
       "DESCRIPCIÓN": "FANTA NARANJA PET 300X12 RF ",
-      "STOCK PT": 236.5,
+      "STOCK PT": 418.5,
       "Familia": "Fanta",
       "Status": "En circulación"
     },
@@ -902,7 +902,7 @@
       "BASIS": 562,
       "SAP": 257069,
       "DESCRIPCIÓN": "FANTA NARANJA VR 296x24 RF",
-      "STOCK PT": 75.54,
+      "STOCK PT": 115.54,
       "Familia": "Fanta",
       "Status": "En circulación"
     },
@@ -1198,7 +1198,7 @@
       "BASIS": 2055,
       "SAP": 256567,
       "DESCRIPCIÓN": "FRUGOS DEL VALLE FRESH PET 500MLX12",
-      "STOCK PT": 127.66999999999999,
+      "STOCK PT": 267.67,
       "Familia": "Frugos / Fresh",
       "Status": "En circulación"
     },
@@ -1302,7 +1302,7 @@
       "BASIS": 164,
       "SAP": 252565,
       "DESCRIPCIÓN": "INCA KOLA 400 VR x20",
-      "STOCK PT": 84.95,
+      "STOCK PT": 324.95,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1326,7 +1326,7 @@
       "BASIS": 537,
       "SAP": 256813,
       "DESCRIPCIÓN": "INCA KOLA PET 1LX6 RF 2.0",
-      "STOCK PT": 299.17,
+      "STOCK PT": 539.17,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1446,7 +1446,7 @@
       "BASIS": 102,
       "SAP": 250030,
       "DESCRIPCIÓN": "INCA KOLA VR 296 x24",
-      "STOCK PT": 89.96,
+      "STOCK PT": 129.96,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -2027,6 +2027,11 @@
   "fecha_ingresos": "31/12/2026",
   "nuevos_ingresos": [
     {
+      "Código": "256668",
+      "Descripción": "COCA COLA 1.0 PET PQX6 RF",
+      "Cantidad": 480
+    },
+    {
       "Código": "252566",
       "Descripción": "COCA COLA 400 VR x20",
       "Cantidad": 120
@@ -2034,7 +2039,7 @@
     {
       "Código": "256759",
       "Descripción": "COCA COLA PET 600MLX12 RF",
-      "Cantidad": 200
+      "Cantidad": 1000
     },
     {
       "Código": "257154",
@@ -2057,6 +2062,11 @@
       "Cantidad": 60
     },
     {
+      "Código": "257079",
+      "Descripción": "FANTA NARANJA PET 300X12 RF",
+      "Cantidad": 182
+    },
+    {
       "Código": "257051",
       "Descripción": "FANTA NARANJA PET 3LX4RF",
       "Cantidad": 120
@@ -2067,9 +2077,54 @@
       "Cantidad": 250
     },
     {
+      "Código": "257069",
+      "Descripción": "FANTA NARANJA VR 296x24 RF",
+      "Cantidad": 40
+    },
+    {
+      "Código": "256567",
+      "Descripción": "FRUGOS DEL VALLE FRESH PET 500MLX12",
+      "Cantidad": 140
+    },
+    {
+      "Código": "252565",
+      "Descripción": "INCA KOLA 400 VR x20",
+      "Cantidad": 240
+    },
+    {
+      "Código": "256813",
+      "Descripción": "INCA KOLA PET 1LX6 RF 2.0",
+      "Cantidad": 240
+    },
+    {
       "Código": "256817",
       "Descripción": "INCA KOLA PET 600ML X12 RF 2.0",
       "Cantidad": 100
+    },
+    {
+      "Código": "250030",
+      "Descripción": "INCA KOLA VR 296 x24",
+      "Cantidad": 40
+    },
+    {
+      "Código": "257168",
+      "Descripción": "SAN LUIS EXPRIM LIMA C/G PET 625MLX15",
+      "Cantidad": 90
+    },
+    {
+      "Código": "256983",
+      "Descripción": "SAN LUIS EXPRIM LIMON PET S/G 625MLX15",
+      "Cantidad": 90
+    },
+    {
+      "Código": "256970",
+      "Descripción": "SAN LUIS EXPRIM MANZANA C/G 625MLX15",
+      "Cantidad": 180
+    },
+    {
+      "Código": "254780",
+      "Descripción": "SAN LUIS SIN GAS 500ML PET X12",
+      "Cantidad": 140
     },
     {
       "Código": "250736",
@@ -2077,9 +2132,19 @@
       "Cantidad": 150
     },
     {
+      "Código": "257112",
+      "Descripción": "SAN LUIS SIN GAS PET 3LX06",
+      "Cantidad": 135
+    },
+    {
       "Código": "256783",
       "Descripción": "SAN LUIS SIN GAS PET 750 MLX15 ET",
       "Cantidad": 480
+    },
+    {
+      "Código": "252348",
+      "Descripción": "SAN LUIS SPORT SIN GAS PFM 1000",
+      "Cantidad": 960
     },
     {
       "Código": "256905",
