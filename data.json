@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:27:01",
+  "updated_at": "2027-01-02T08:32:47",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -38,7 +38,7 @@
       "BASIS": 1891,
       "SAP": 252323,
       "DESCRIPCIÓN": "SAN LUIS CON GAS PET625x15",
-      "STOCK PT": -1.93,
+      "STOCK PT": 15.07,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -990,7 +990,7 @@
       "BASIS": 685,
       "SAP": 257017,
       "DESCRIPCIÓN": "FDV BEB DURAZNO TBA 1.45LX8",
-      "STOCK PT": 78,
+      "STOCK PT": 118,
       "Familia": "Frugos / Fresh",
       "Status": "En circulación"
     },
