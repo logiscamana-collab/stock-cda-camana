@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:41:01",
+  "updated_at": "2027-01-02T12:41:42",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -671,38 +671,6 @@
       "SAP": 403924,
       "DESCRIPCIÓN": "ENVASES VRE AMBAR 650MLX12",
       "STOCK PT": 0,
-      "Familia": "Envase",
-      "Status": "Retirar"
-    },
-    {
-      "BASIS": 0,
-      "SAP": 752106,
-      "DESCRIPCIÓN": "LA CARAVEDO PURO ITALIA 750MLX01",
-      "STOCK PT": 6,
-      "Familia": "Envase",
-      "Status": "Retirar"
-    },
-    {
-      "BASIS": 0,
-      "SAP": 751941,
-      "DESCRIPCIÓN": "LA CARAVEDO PURO TORONTEL BOT 750MLX01",
-      "STOCK PT": 6,
-      "Familia": "Envase",
-      "Status": "Retirar"
-    },
-    {
-      "BASIS": 0,
-      "SAP": 752136,
-      "DESCRIPCIÓN": "PORTON ACHOLADO MACHU PICCHU 750MLX01",
-      "STOCK PT": 6,
-      "Familia": "Envase",
-      "Status": "Retirar"
-    },
-    {
-      "BASIS": 0,
-      "SAP": 752134,
-      "DESCRIPCIÓN": "PORTON QUEBRANTA MACHU PICCHU 750MLX01",
-      "STOCK PT": 6,
       "Familia": "Envase",
       "Status": "Retirar"
     },
@@ -1611,6 +1579,14 @@
       "Status": "En circulación"
     },
     {
+      "BASIS": 0,
+      "SAP": 752106,
+      "DESCRIPCIÓN": "LA CARAVEDO PURO ITALIA 750MLX01",
+      "STOCK PT": 6,
+      "Familia": "Licores",
+      "Status": "En circulación"
+    },
+    {
       "BASIS": 7773,
       "SAP": 751970,
       "DESCRIPCIÓN": "LA CARAVEDO PURO QUEBRANTA BOT 4L X01 - TR",
@@ -1623,6 +1599,22 @@
       "SAP": 751971,
       "DESCRIPCIÓN": "LA CARAVEDO PURO QUEBRANTA BOT 750ML X01 - TR",
       "STOCK PT": 36,
+      "Familia": "Licores",
+      "Status": "En circulación"
+    },
+    {
+      "BASIS": 0,
+      "SAP": 751941,
+      "DESCRIPCIÓN": "LA CARAVEDO PURO TORONTEL BOT 750MLX01",
+      "STOCK PT": 6,
+      "Familia": "Licores",
+      "Status": "En circulación"
+    },
+    {
+      "BASIS": 0,
+      "SAP": 752136,
+      "DESCRIPCIÓN": "PORTON ACHOLADO MACHU PICCHU 750MLX01",
+      "STOCK PT": 6,
       "Familia": "Licores",
       "Status": "En circulación"
     },
@@ -1679,6 +1671,14 @@
       "SAP": 751976,
       "DESCRIPCIÓN": "PORTON MOSTO VERDE TORONTEL BOT 750ML X01 - TR",
       "STOCK PT": 27,
+      "Familia": "Licores",
+      "Status": "En circulación"
+    },
+    {
+      "BASIS": 0,
+      "SAP": 752134,
+      "DESCRIPCIÓN": "PORTON QUEBRANTA MACHU PICCHU 750MLX01",
+      "STOCK PT": 6,
       "Familia": "Licores",
       "Status": "En circulación"
     },
