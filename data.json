@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:32:47",
+  "updated_at": "2027-01-02T12:36:01",
   "source": "12 BEBIDA CAMANA DICIEMBRE 2026 S.I.xlsx",
   "rows": [
     {
@@ -142,7 +142,7 @@
       "BASIS": 39,
       "SAP": 257112,
       "DESCRIPCIÓN": "SAN LUIS SIN GAS PET 3LX06",
-      "STOCK PT": 593.33,
+      "STOCK PT": 773.33,
       "Familia": "Agua",
       "Status": "En circulación"
     },
@@ -398,7 +398,7 @@
       "BASIS": 5242,
       "SAP": 256660,
       "DESCRIPCIÓN": "COCA COLA PET 2.5 LX6 RF.",
-      "STOCK PT": 302.33,
+      "STOCK PT": 1166.33,
       "Familia": "Coca Cola",
       "Status": "En circulación"
     },
@@ -1070,7 +1070,7 @@
       "BASIS": 5154,
       "SAP": 254898,
       "DESCRIPCIÓN": "FRUGOS BEBIDA DURAZNO  TBA ML 235 X 24",
-      "STOCK PT": 3.71,
+      "STOCK PT": 87.71,
       "Familia": "Frugos / Fresh",
       "Status": "En circulación"
     },
@@ -1270,7 +1270,7 @@
       "BASIS": 2037,
       "SAP": 256500,
       "DESCRIPCIÓN": "INCA KOLA  PET 300MLX6-CRCG ET/PR ",
-      "STOCK PT": 191.67,
+      "STOCK PT": 541.67,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1342,7 +1342,7 @@
       "BASIS": 540,
       "SAP": 256816,
       "DESCRIPCIÓN": "INCA KOLA PET 2.5LX6 RF 2.0",
-      "STOCK PT": 836.67,
+      "STOCK PT": 1124.67,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1366,7 +1366,7 @@
       "BASIS": 593,
       "SAP": 256817,
       "DESCRIPCIÓN": "INCA KOLA PET 600ML X12 RF 2.0",
-      "STOCK PT": 528.25,
+      "STOCK PT": 1128.25,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -1438,7 +1438,7 @@
       "BASIS": 155,
       "SAP": 250033,
       "DESCRIPCIÓN": "INCA KOLA VR 1500 x08",
-      "STOCK PT": 137.5,
+      "STOCK PT": 317.5,
       "Familia": "Inca Kola",
       "Status": "En circulación"
     },
@@ -2025,5 +2025,41 @@
     "Familia": "Todos"
   },
   "fecha_ingresos": "02/01/2027",
-  "nuevos_ingresos": []
+  "nuevos_ingresos": [
+    {
+      "Código": "256660",
+      "Descripción": "COCA COLA PET 2.5 LX6 RF.",
+      "Cantidad": 864
+    },
+    {
+      "Código": "254898",
+      "Descripción": "FRUGOS BEBIDA DURAZNO  TBA ML 235 X 24",
+      "Cantidad": 84
+    },
+    {
+      "Código": "256500",
+      "Descripción": "INCA KOLA  PET 300MLX6-CRCG ET/PR",
+      "Cantidad": 350
+    },
+    {
+      "Código": "256816",
+      "Descripción": "INCA KOLA PET 2.5LX6 RF 2.0",
+      "Cantidad": 288
+    },
+    {
+      "Código": "256817",
+      "Descripción": "INCA KOLA PET 600ML X12 RF 2.0",
+      "Cantidad": 600
+    },
+    {
+      "Código": "250033",
+      "Descripción": "INCA KOLA VR 1500 x08",
+      "Cantidad": 180
+    },
+    {
+      "Código": "257112",
+      "Descripción": "SAN LUIS SIN GAS PET 3LX06",
+      "Cantidad": 180
+    }
+  ]
 }
